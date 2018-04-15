@@ -120,7 +120,8 @@ Product parameters:
 
 
 # GPIO: 
-![0](https://github.com/gao540166030/hello-world/blob/master/Images/Ground%20pins.png)
+
+![1](https://github.com/gao540166030/hello-world/blob/master/Images/WiringPi.png)
 
 * DTH11                                                    ----- Pin#07(WiringPi 7)
 * Buzzer	                                           ----- Pin#11(WiringPi 0)
@@ -133,10 +134,6 @@ Product parameters:
 * Green LED for temperature and humidity detection module  ----- Pin#36(WiringPi 27)  
 * Yellow LED for temperature and humidity detection module ----- Pin#38(WiringPi 28)  
 * Red LED for temperature and humidity detection module    ----- Pin#40(WiringPi 29)  
-
-![1](https://github.com/gao540166030/hello-world/blob/master/Images/WiringPi.png)
-
-
 
 # Draft
 External circuit design for draft
