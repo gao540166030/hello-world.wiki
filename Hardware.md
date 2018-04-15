@@ -151,6 +151,29 @@ PCB Prins
 Bill of Materials
 ![6](https://github.com/gao540166030/hello-world/blob/master/Images/Bill%20of%20Materials.png)
 
+Front of PCB
+![7](https://github.com/gao540166030/hello-world/blob/master/Images/Front%20of%20PCB.JPG)
+
+Back of PCB
+![8](https://github.com/gao540166030/hello-world/blob/master/Images/Back%20of%20PCB.JPG)
+
+Front of PCB after soldering
+![9](https://github.com/gao540166030/hello-world/blob/master/Images/Front%20of%20PCB%20after%20soldering.JPG)
+
+Back of PCB after soldering.JPG
+![10](https://github.com/gao540166030/hello-world/blob/master/Images/Back%20of%20PCB%20after%20soldering.JPG)
+
+PCB
+![11](https://github.com/gao540166030/hello-world/blob/master/Images/PCB.JPG)
+![12](https://github.com/gao540166030/hello-world/blob/master/Images/PCB1.JPG)
+
+PCB with RPI
+![13](https://github.com/gao540166030/hello-world/blob/master/Images/PCB%20with%20RPI1.JPG)
+
+Connected
+![14](https://github.com/gao540166030/hello-world/blob/master/Images/Connected.JPG)
+
+
 
 
 
