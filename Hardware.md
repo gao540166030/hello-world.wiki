@@ -141,6 +141,25 @@ External circuit design for draft
 Whole system combined by Raspberry Pie and external circuit
 ![3](https://github.com/gao540166030/hello-world/blob/master/Images/IMG_1586.jpg)
 
+# PCB
+Schematic Prints
+![4](https://github.com/gao540166030/hello-world/blob/master/Images/Schematic%20Prints.png)
+
+PCB Prins
+![5](https://github.com/gao540166030/hello-world/blob/master/Images/PCB%20Prins.png)
+
+Bill of Materials
+![6](https://github.com/gao540166030/hello-world/blob/master/Images/Bill%20of%20Materials.png)
+
+
+
+
+
+
+
+
+
+
 
 
 
