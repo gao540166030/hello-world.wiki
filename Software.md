@@ -2,3 +2,18 @@ The main program of this project tried to use three different programming langua
 
 # Flow Chart for main
 ![1](https://github.com/gao540166030/hello-world/blob/master/Images/Flow%20Chart.png)
+
+# QT
+When the external sensor detects that no one approaches and the tilt sensor is not triggered, the security monitoring system transmits this signal to the screen and the PCB at the same time. The lights on screen and PCB are green.
+![2](https://github.com/gao540166030/hello-world/blob/master/Images/green.png)
+
+When the external sensor detects that someone is approaching, the security monitoring system transmits this signal to the screen and the PCB at the same time. The yellow lights on screen and PCB are on.
+![3](https://github.com/gao540166030/hello-world/blob/master/Images/yellow.png)
+
+Once the tilt sensor is triggered, the security monitoring system transmits this signal to the screen and the PCB at the same time. The red light on the screen is red. The PCB board will emit a red light and whistle or red and yellow lights and whistle depending on whether anyone is getting close or not.
+![4](https://github.com/gao540166030/hello-world/blob/master/Images/red.png)
+
+
+
+
+
