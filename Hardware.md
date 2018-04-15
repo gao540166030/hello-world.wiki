@@ -135,7 +135,7 @@ Product parameters:
 * Yellow LED for temperature and humidity detection module ----- Pin#38  
 * Red LED for temperature and humidity detection module    ----- Pin#40  
 
-https://github.com/gao540166030/hello-world/blob/master/Images/WiringPi.png
+![1](https://github.com/gao540166030/hello-world/blob/master/Images/WiringPi.png)
 
 
 
