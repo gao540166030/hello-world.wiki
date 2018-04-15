@@ -1,29 +1,29 @@
 # Components:
 Raspberry Pi
 
-DHT11 Temperature & Humidity Sensors
+* DHT11 Temperature & Humidity Sensors
 
-HC-SR501 Passive Infrared (PIR) Motion Sensor
+* HC-SR501 Passive Infrared (PIR) Motion Sensor
 
-Gold SW520D Angle Sensor Module
+* Gold SW520D Angle Sensor Module
 
-Miniature 5V Cooling Fan
+* Miniature 5V Cooling Fan
 
-DC3.3-5V Low Level Trigger Magnetic Passive Buzzer
+* DC3.3-5V Low Level Trigger Magnetic Passive Buzzer
 
-2*Green LEDS
+* 2*Green LEDS
 
-2*Yellow LEDS
+* 2*Yellow LEDS
 
-2*Red LEDS
+* 2*Red LEDS
 
-2* 8550 Transistors
+* 2* 8550 Transistors
 
-1K Resistances
+* 1K Resistances
 
-GPIO 40 Pin Header
+* GPIO 40 Pin Header
 
-GPIO 40 pin cable
+* GPIO 40 pin cable
 
 # DHT11 Temperature & Humidity Sensors
 Product parameters:
@@ -121,6 +121,8 @@ Using a wide voltage comparator LM393
 
 # GPIO: 
 ![1](https://github.com/gao540166030/hello-world/blob/master/Images/GPIO.jpg)
+
+
 DTH11----- Pin#07   
 Buzzer	----- Pin#11
 HC-SR501----- Pin#12
