@@ -1,8 +1,12 @@
 # Components:
 Raspberry Pi
+
 DHT11 Temperature & Humidity Sensors
+
 HC-SR501 Passive Infrared (PIR) Motion Sensor
+
 Gold SW520D Angle Sensor Module
+
 Miniature 5V Cooling Fan
 DC3.3-5V Low Level Trigger Magnetic Passive Buzzer
 2*Green LEDS
