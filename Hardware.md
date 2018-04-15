@@ -168,10 +168,11 @@ PCB
 ![12](https://github.com/gao540166030/hello-world/blob/master/Images/PCB1.JPG)
 
 PCB with RPI
-![13](https://github.com/gao540166030/hello-world/blob/master/Images/PCB%20with%20RPI1.JPG)
+![13](https://github.com/gao540166030/hello-world/blob/master/Images/PCB%20with%20RPI.JPG)
+![14](https://github.com/gao540166030/hello-world/blob/master/Images/PCB%20with%20RPI1.JPG)
 
 Connected
-![14](https://github.com/gao540166030/hello-world/blob/master/Images/Connected.JPG)
+![15](https://github.com/gao540166030/hello-world/blob/master/Images/Connected.JPG)
 
 
 
