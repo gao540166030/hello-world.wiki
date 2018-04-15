@@ -134,6 +134,15 @@ Product parameters:
 * Green LED for temperature and humidity detection module  ----- Pin#36  
 * Yellow LED for temperature and humidity detection module ----- Pin#38  
 * Red LED for temperature and humidity detection module    ----- Pin#40  
+# Draft
+External circuit design for draft
+![2](https://github.com/gao540166030/hello-world/blob/master/Images/IMG_1583.jpg)
+
+Whole system combined by Raspberry Pie and external circuit
+![3](https://github.com/gao540166030/hello-world/blob/master/Images/IMG_1586.jpg)
+
+
+
 
 
 
