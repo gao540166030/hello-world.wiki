@@ -1,0 +1,71 @@
+# Components:
+Raspberry Pi
+DHT11 Temperature & Humidity Sensors
+HC-SR501 Passive Infrared (PIR) Motion Sensor
+Gold SW520D Angle Sensor Module
+Miniature 5V Cooling Fan
+DC3.3-5V Low Level Trigger Magnetic Passive Buzzer
+2*Green LEDS
+2*Yellow LEDS
+2*Red LEDS
+2* 8550 Transistors
+1K Resistances
+GPIO 40 Pin Header
+GPIO 40 pin cable
+
+# DHT11 Temperature & Humidity Sensors
+Product parameters:
+Relative humidity 
+Resolution: 16Bit 
+Repeatability: ±1% RH 
+Accuracy: At 25℃ ±5% RH
+Interchangeability: fully interchangeable 
+Response time: 1 / e (63%) of 25℃ 6s 
+1m / s air 6s
+Hysteresis: <± 0.3% RH
+Long-term stability: <± 0.5% RH / yr in
+
+Temperature 
+Resolution: 16Bit 
+Repeatability: ±0.2℃ 
+Range: At 25℃	±2℃
+Response time: 1 / e (63%) 10S
+
+Electrical Characteristics 
+Power supply: DC 3.5～5.5V
+Supply Current: measurement 0.3mA standby 60μ A 
+Sampling period: more than 2 seconds
+
+Pin Description
+1, the VDD power supply 3.5～5.5V DC 
+2, DATA serial data, a single bus
+3, NC, empty pin
+4, GND ground, the negative power
+
+# HC-SR501 Passive Infrared (PIR) Motion Sensor
+Product parameters:
+Voltage: 5V – 20V
+Power Consumption: 65mA
+TTL output: 3.3V, 0V
+Delay time: Adjustable (.3->5min)
+Lock time: 0.2 sec
+Trigger methods: L – disable repeat trigger, H enable repeat trigger
+Sensing range: less than 120 degree, within 7 meters
+Temperature: – 15 ~ +70
+Dimension: 32*24 mm, distance between screw 28mm, M2, Lens dimension in diameter: 23mm
+
+# Gold SW520D Angle Sensor Module
+Product parameters:
+The use of highly sensitive angle switch SW-520D as a sensor.
+The comparator output signal clean, good waveform, driving ability, than 15mA.
+The working voltage 3.3V-5V
+The output format: Digital switching output (0 and 1)
+A fixed bolt hole for easy installation
+Small PCB board size: 3.2cm x 1.4cm
+Using a wide voltage comparator LM393
+
+# GPIO: 
+![4](https://github.com/gao540166030/hello-world/blob/master/Images/GPIO.jpg)
+
+
+
