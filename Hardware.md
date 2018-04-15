@@ -69,18 +69,18 @@ Electrical Characteristics
 
 Pin Description
 
-* 1, the VDD power supply 3.5～5.5V DC 
+* The VDD power supply 3.5～5.5V DC 
 
-* 2, DATA serial data, a single bus
+* DATA serial data, a single bus
 
-* 3, NC, empty pin
+* NC, empty pin
 
-* 4, GND ground, the negative power
+* GND ground, the negative power
 
 
 # HC-SR501 Passive Infrared (PIR) Motion Sensor
 
-* Product parameters:
+Product parameters:
 
 * Voltage: 5V – 20V
 
