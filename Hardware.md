@@ -122,18 +122,17 @@ Product parameters:
 # GPIO: 
 ![0](https://github.com/gao540166030/hello-world/blob/master/Images/Ground%20pins.png)
 
-
-* DTH11                                                    ----- Pin#07
-* Buzzer	                                           ----- Pin#11
-* HC-SR501                                                 ----- Pin#12
-* Cooling Fan                                              ----- Pin#31
-* SW520D	                                           ----- Pin#32
-* Green LED for security monitoring system                 ----- Pin#33  
-* Yellow LED for security monitoring system                ----- Pin#35  
-* Red LED for security monitoring system                   ----- Pin#37  
-* Green LED for temperature and humidity detection module  ----- Pin#36  
-* Yellow LED for temperature and humidity detection module ----- Pin#38  
-* Red LED for temperature and humidity detection module    ----- Pin#40  
+* DTH11                                                    ----- Pin#07(WiringPi 7)
+* Buzzer	                                           ----- Pin#11(WiringPi 0)
+* HC-SR501                                                 ----- Pin#12(WiringPi 1)
+* Cooling Fan                                              ----- Pin#31(WiringPi 22)
+* SW520D	                                           ----- Pin#32(WiringPi 26)
+* Green LED for security monitoring system                 ----- Pin#33(WiringPi 23)  
+* Yellow LED for security monitoring system                ----- Pin#35(WiringPi 24)  
+* Red LED for security monitoring system                   ----- Pin#37(WiringPi 25)  
+* Green LED for temperature and humidity detection module  ----- Pin#36(WiringPi 27)  
+* Yellow LED for temperature and humidity detection module ----- Pin#38(WiringPi 28)  
+* Red LED for temperature and humidity detection module    ----- Pin#40(WiringPi 29)  
 
 ![1](https://github.com/gao540166030/hello-world/blob/master/Images/WiringPi.png)
 
