@@ -123,17 +123,17 @@ Product parameters:
 ![1](https://github.com/gao540166030/hello-world/blob/master/Images/GPIO.jpg)
 
 
-DTH11----- Pin#07   
-Buzzer	----- Pin#11
-HC-SR501----- Pin#12
-Cooling Fan----- Pin#31   
-SW520D	----- Pin#32   
-Green LED for security monitoring system----- Pin# 33  
-Yellow LED for security monitoring system----- Pin#35  
-Red LED for security monitoring system----- Pin#37  
-Green LED for temperature and humidity detection module----- Pin#36  
-Yellow LED for temperature and humidity detection module----- Pin#38  
-Red LED for temperature and humidity detection module----- Pin#40  
+DTH11                                                    ----- Pin#07   
+Buzzer	                                                 ----- Pin#11
+HC-SR501                                                 ----- Pin#12
+Cooling Fan                                              ----- Pin#31   
+SW520D	                                                 ----- Pin#32   
+Green LED for security monitoring system                 ----- Pin#33  
+Yellow LED for security monitoring system                ----- Pin#35  
+Red LED for security monitoring system                   ----- Pin#37  
+Green LED for temperature and humidity detection module  ----- Pin#36  
+Yellow LED for temperature and humidity detection module ----- Pin#38  
+Red LED for temperature and humidity detection module    ----- Pin#40  
 
 
 
