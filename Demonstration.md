@@ -7,7 +7,7 @@ Once the cultural relics ambient temperature set the alert value (26℃-30℃), 
 ![2](https://github.com/gao540166030/hello-world/blob/master/Images/26%E2%84%83.jpg)
 
 # State three:
-Suppose the cultural relic's ambient temperature is near a critical value (for example, above 30 ℃). The fan is working, the red LED is on (red LED for temperature and humidity detection module).
+Suppose the cultural relic's ambient temperature is near a critical value (above 30 ℃). The fan is working, the red LED is on (red LED for temperature and humidity detection module).
 ![3](https://github.com/gao540166030/hello-world/blob/master/Images/31%E2%84%83.jpg)
 
 # State four:
